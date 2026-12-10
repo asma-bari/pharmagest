@@ -1,6 +1,6 @@
 # PharmaGest - Gestion d'une pharmacie
 
-Mini-projet ENSA Agadir (4ème année DLA). Application web Spring Boot / API REST / Spring Data JPA / H2 ou MySQL, avec une interface HTML / CSS / JavaScript.
+Application web Spring Boot / API REST / Spring Data JPA / H2 ou MySQL, avec une interface HTML / CSS / JavaScript.
 
 ![Java 17](https://img.shields.io/badge/Java-17-orange)
 ![Spring Boot 3.3](https://img.shields.io/badge/Spring%20Boot-3.3-brightgreen)
